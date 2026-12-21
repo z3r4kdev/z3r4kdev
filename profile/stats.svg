@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Estat&#237;sticas do GitHub de Raphael Marques, Rank: B-</title>
-        <desc id="descId">Total de estrelas: 27, Total de Commits  (Ano passado) : 128, Total de PRs: 25, Total de Issues: 2, Contribuiu para (ano passado): 16</desc>
+        <desc id="descId">Total de estrelas: 27, Total de Commits  (Ano passado) : 129, Total de PRs: 26, Total de Issues: 2, Contribuiu para (ano passado): 16</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 181.2806850208904;
+        stroke-dashoffset: 180.58769131938217;
       }
     }
   
@@ -184,7 +184,7 @@
         x="274.01"
         y="12.5"
         data-testid="commits"
-      >128</text>
+      >129</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="274.01"
         y="12.5"
         data-testid="prs"
-      >25</text>
+      >26</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
